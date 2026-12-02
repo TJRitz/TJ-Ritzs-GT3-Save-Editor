@@ -138,6 +138,9 @@ public sealed class Ps2CardLocation : SaveLocation
     public override string DisplayName => $"{Path.GetFileName(_path)} → {_directoryName}";
     public override Gt3Region RegionHint => Gt3RegionInfo.FromFolderName(_directoryName);
 
+    /// <summary>Free space on the card, for display before writing.</summary>
+    public long FreeBytes => Ps2CardImage.Parse(File.ReadAllBytes(_path)).FreeBytes;
+
     public override byte[] ReadGameData()
     {
         var card = Ps2CardImage.Parse(File.ReadAllBytes(_path));
