@@ -10,7 +10,7 @@ One click adds a stock example of every car valid for your save's region — hid
 
 - **Garage** — browse your cars by name (not raw hex), search, duplicate, delete, export/import single cars as `.gt3car` files.
 - **Career** — set credits or max them (99,999,999); gold all 48 license tests with one click, or set medals test by test.
-- **Region-correct** — NTSC-U, PAL and NTSC-J car lists differ (Formula cars vs Polyphony 001/002, Vauxhall/Opel sets, hidden cars). The editor detects your region from the save folder and language, and only adds cars that exist in it.
+- **Region-correct** — NTSC-U, PAL and NTSC-J car lists differ (NTSC Formula cars vs PAL's Polyphony pair, Vauxhall/Opel sets, hidden cars). The editor detects your region from the save folder and language, and only adds cars that exist in it.
 - **Safety first** — automatic timestamped backup before every write; the save checksum is validated on open and rebuilt on save; untouched saves round-trip byte-identical; every edit is verified by re-parsing before anything is written.
 
 ## Supported save formats
