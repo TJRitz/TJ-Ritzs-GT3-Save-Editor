@@ -35,7 +35,7 @@ Other wrappers (`.max`, `.cbs`, `.xps`, `.sps`, `.psv`) can be converted to `.ps
 
 ## Known limits (v1)
 
-- Seven NTSC-U cars have no harvested stock template yet (six unused Eunos Roadster variants and the extra Lancer Evolution VI Rally Car) — Add All Cars lists them as skipped until a sample containing them turns up. PAL/NTSC-J miss the same cars plus their regional S2000.
+- Three NTSC-U cars have no clean stock template yet (Eunos Roadster SR-Limited '97, Eunos Roadster V-Special II, and the extra Lancer Evolution VI Rally Car) — Add All Cars lists them as skipped until a clean sample containing them turns up. PAL/NTSC-J miss the same cars plus their regional S2000.
 - If you delete or duplicate cars, the game's currently-selected car may change (the selection pointer couldn't be proven from samples). Add All Cars never moves existing cars, so your selection is untouched by it.
 - Hybrid part mixing is not in v1 (invalid combos can freeze the game).
 
