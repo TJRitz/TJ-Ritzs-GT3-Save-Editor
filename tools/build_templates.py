@@ -61,6 +61,46 @@ def main() -> int:
             "recordBase64": base64.b64encode(bytes(raw)).decode(),
         })
 
+    # Secondary source: gf_26919 (GameFAQs 197-car save) fills codes the
+    # Apollo samples never contained. Same hybrid screening as the index:
+    # Power Modifier 0, brake balance <= 1000, settings[67] == 1, and no
+    # absent-gear sentinel (64537) in gears 1-6.
+    covered_so_far = {int(t["codeHash"], 16) for t in templates}
+    gf_path = RESEARCH / "samples" / "raw" / "gf_26919" / "BASCUS-97102GAMEDATA"
+    if gf_path.exists():
+        data = gf_path.read_bytes()
+        end = struct.unpack_from("<i", data, 4)[0]
+        payload = bytes(b ^ 0xFF for b in data[64:64 + end])
+        car_count = struct.unpack_from("<i", payload, 112 - 64)[0]
+        for i in range(car_count):
+            off = 368 - 64 + i * 516
+            rec = bytearray(payload[off:off + 516])
+            code = struct.unpack_from("<Q", rec, 0)[0]
+            car = by_code.get(code)
+            if car is None or code in covered_so_far:
+                continue
+            settings = struct.unpack_from("<69i", rec, SETTINGS_OFFSET)
+            hybrid = (
+                settings[50] != 0
+                or settings[11] > 1000 or settings[12] > 1000
+                or settings[67] != 1
+                or any(settings[g] == 64537 for g in range(6))
+            )
+            if hybrid:
+                print(f"SKIP gf_26919 {car['name']}: hybrid flags", file=sys.stderr)
+                continue
+            struct.pack_into("<i", rec, POWER_MODIFIER_OFFSET, 0)
+            struct.pack_into("<i", rec, TRAVEL_METER_OFFSET, 0)
+            templates.append({
+                "codeHash": car["codeHash"],
+                "name": car["name"],
+                "source": f"gf_26919#{i}",
+                "verdict": "stock-plausible (gf_26919 fill)",
+                "recordBase64": base64.b64encode(bytes(rec)).decode(),
+            })
+            covered_so_far.add(code)
+            print(f"gf_26919 fill: {car['name']}")
+
     templates.sort(key=lambda t: t["name"])
     OUT.write_text(json.dumps(templates, indent=1))
 
