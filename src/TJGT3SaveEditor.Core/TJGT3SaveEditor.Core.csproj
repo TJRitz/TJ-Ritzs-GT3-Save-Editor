@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>TJGT3SaveEditor.Core</RootNamespace>
+    <AssemblyName>TJGT3SaveEditor.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data\car-catalog.json" LogicalName="TJGT3SaveEditor.Core.Data.car-catalog.json" />
+    <EmbeddedResource Include="Data\car-templates.json" LogicalName="TJGT3SaveEditor.Core.Data.car-templates.json" />
+  </ItemGroup>
+
+</Project>

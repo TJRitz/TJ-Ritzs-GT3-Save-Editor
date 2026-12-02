@@ -1,0 +1,2708 @@
+[
+ {
+  "name": "Acura CL 3.2 Type S",
+  "label": "acura_cl_types_00",
+  "codeHash": "0xA6CBAF5DF493D129",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Acura",
+  "modelFile": "ha0019"
+ },
+ {
+  "name": "Acura INTEGRA Type R",
+  "label": "acura_integra_typer_00",
+  "codeHash": "0x90C9BB64A3C3139D",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Acura",
+  "modelFile": "ha0020"
+ },
+ {
+  "name": "Acura NSX",
+  "label": "acura_nsx_32l_97",
+  "codeHash": "0x79B5412ADCC414AE",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Acura",
+  "modelFile": "ha0010"
+ },
+ {
+  "name": "Acura NSX",
+  "label": "acura_nsx_93",
+  "codeHash": "0xF2C37F77881415AD",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Acura",
+  "modelFile": "ha0011"
+ },
+ {
+  "name": "Acura RS-X Detroit Motor Show Version",
+  "label": "rsx_detroitver_01",
+  "codeHash": "0xD246BB995CA4956D",
+  "regions": [
+   "NTSC-U",
+   "PAL"
+  ],
+  "hidden": false,
+  "manufacturer": "Acura",
+  "modelFile": "ha0021",
+  "notes": "Acura RSX Type-S; not in NTSC-J"
+ },
+ {
+  "name": "Alfa Romeo 156 2.5 V6 24V",
+  "label": "_156_25v6_00",
+  "codeHash": "0xB6BEC9AF99A3C48A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Alfa Romeo",
+  "modelFile": "ar0006"
+ },
+ {
+  "name": "Aston Martin DB7 Vantage Coupe",
+  "label": "db7_vantage_coupe_00",
+  "codeHash": "0x7BA7AD36847BDEBB",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Aston Martin",
+  "modelFile": "am0007"
+ },
+ {
+  "name": "Aston Martin V8 Vantage",
+  "label": "v8_vantage_00",
+  "codeHash": "0x61DDD334141EF02B",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Aston Martin",
+  "modelFile": "am0006"
+ },
+ {
+  "name": "Aston Martin Vanquish",
+  "label": "vanquish_00",
+  "codeHash": "0xEEE3D74F3D9DB5E0",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Aston Martin",
+  "modelFile": "am0008"
+ },
+ {
+  "name": "Audi S4",
+  "label": "s4_00",
+  "codeHash": "0x00000B373697D830",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Audi",
+  "modelFile": "au0005"
+ },
+ {
+  "name": "Audi TT 1.8T quattro",
+  "label": "tt_00",
+  "codeHash": "0x00000D3F4E97D830",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Audi",
+  "modelFile": "au0007",
+  "variantLabel": "tt_00_ext",
+  "variantCodeHash": "0xF4E97D830BF97E1F"
+ },
+ {
+  "name": "BMW 328ci",
+  "label": "_328ci_00",
+  "codeHash": "0xDF66C9C63D37D973",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "BMW",
+  "modelFile": "bm0006"
+ },
+ {
+  "name": "Chevrolet Camaro Race Car",
+  "label": "camaro_race_00",
+  "codeHash": "0x6FBFDFC15AD590A9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chevrolet",
+  "modelFile": "cv0025"
+ },
+ {
+  "name": "Chevrolet Camaro SS",
+  "label": "camaro_ss_00",
+  "codeHash": "0xE1E5BEFF85F450A6",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chevrolet",
+  "modelFile": "cv0023"
+ },
+ {
+  "name": "Chevrolet Camaro Z28",
+  "label": "camaro_z28_coupe_97",
+  "codeHash": "0x50B5837A8AB8096C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chevrolet",
+  "modelFile": "cv0004"
+ },
+ {
+  "name": "Chevrolet Corvette C5R",
+  "label": "corvette_cr5_00",
+  "codeHash": "0x74D6A8AEA5E6B1AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chevrolet",
+  "modelFile": "cv0024"
+ },
+ {
+  "name": "Chevrolet Corvette GRAND SPORT",
+  "label": "corvette_gs_96",
+  "codeHash": "0xF4E9ACCD9D763A68",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chevrolet",
+  "modelFile": "cv0013"
+ },
+ {
+  "name": "Chevrolet Corvette Z06",
+  "label": "corvette_z06_00",
+  "codeHash": "0x74D655628606B1AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chevrolet",
+  "modelFile": "cv0022"
+ },
+ {
+  "name": "Chrysler PT Cruiser",
+  "label": "pt_cruiser_00",
+  "codeHash": "0xF2EBA7C65D667021",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chrysler",
+  "modelFile": "cs0003"
+ },
+ {
+  "name": "Chrysler Viper GTS-R Team Oreca",
+  "label": "viper_gtsr_oreca_00",
+  "codeHash": "0x14D096F93AB762E7",
+  "regions": [
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Chrysler",
+  "modelFile": "cs0004",
+  "notes": "Chrysler-badged Oreca Viper #51 (NTSC-J/PAL)"
+ },
+ {
+  "name": "Citroen Xsara Rally Car",
+  "label": "xsara_wrc_99",
+  "codeHash": "0xF2C37FBF7636F9A9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Citroen",
+  "modelFile": "ci0008"
+ },
+ {
+  "name": "Daihatsu MIRA TR-XX AVANZATO R",
+  "label": "mira_tr_xx_avar_97",
+  "codeHash": "0xEFA96D3D1DA63678",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Daihatsu",
+  "modelFile": "da0032",
+  "notes": "PAL name: Daihatsu Cuore TR-XX Avanzato R (rename, not PAL-only)"
+ },
+ {
+  "name": "Daihatsu STORIA X4",
+  "label": "storia_x4_98",
+  "codeHash": "0xF2D386FFCD7659EF",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Daihatsu",
+  "modelFile": "da0025",
+  "notes": "PAL name: Daihatsu Sirion X4"
+ },
+ {
+  "name": "Dodge Viper GTS",
+  "label": "viper_gts_00",
+  "codeHash": "0x65E57F3F97A6B2A8",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Dodge",
+  "modelFile": "do0014"
+ },
+ {
+  "name": "Dodge Viper GTS-R Team Oreca",
+  "label": "dodge_viper_gtsr_oreca_00",
+  "codeHash": "0x19B87BD8CDF4D127",
+  "regions": [
+   "NTSC-U"
+  ],
+  "hidden": false,
+  "manufacturer": "Dodge",
+  "modelFile": "do0021",
+  "notes": "Dodge-badged Oreca Viper #91 (NTSC-U)"
+ },
+ {
+  "name": "Dodge Viper GTSR Concept",
+  "label": "viper_gtsr_00",
+  "codeHash": "0xF2BF9FCF65C51462",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Dodge",
+  "modelFile": "do0020"
+ },
+ {
+  "name": "Fiat Coupe Turbo Plus",
+  "label": "coupe_turboplus_00",
+  "codeHash": "0x14CFAF2A8C767774",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Fiat",
+  "modelFile": "fi0008"
+ },
+ {
+  "name": "Ford Escort Rally Car",
+  "label": "escort_wrc_00",
+  "codeHash": "0xF2E97FE702D65127",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Ford",
+  "modelFile": "fo0002"
+ },
+ {
+  "name": "Ford Focus Rally Car",
+  "label": "focus_wrc_99",
+  "codeHash": "0xF5E77FBF7644B8AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Ford",
+  "modelFile": "fo0025"
+ },
+ {
+  "name": "Ford GT40",
+  "label": "gt40_66",
+  "codeHash": "0x04159FA34617DB36",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Ford",
+  "modelFile": "fo0030"
+ },
+ {
+  "name": "Ford GT40 Race Car",
+  "label": "gt40_race_69",
+  "codeHash": "0x30BFCB0E7D34D853",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Ford",
+  "modelFile": "fo0007"
+ },
+ {
+  "name": "Ford Mustang SVT Cobra R",
+  "label": "mustang_svt_cobrar_00",
+  "codeHash": "0xDE416935602D941C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Ford",
+  "modelFile": "fo0026"
+ },
+ {
+  "name": "Gillet Vertigo Race Car",
+  "label": "vertigo_97",
+  "codeHash": "0x65E5D34E7DF8D0B2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Gillet",
+  "modelFile": "gl0001"
+ },
+ {
+  "name": "Honda ACCORD Euro-R",
+  "label": "accord_euror_00",
+  "codeHash": "0x5FD7471E1C95D4E2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0091"
+ },
+ {
+  "name": "Honda ARTA NSX",
+  "label": "arta_nsx_00",
+  "codeHash": "0x74C37F773F9BD0A9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0092"
+ },
+ {
+  "name": "Honda Castrol MUGEN NSX",
+  "label": "castrol_nsx_00",
+  "codeHash": "0x6FD995365D365569",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0068"
+ },
+ {
+  "name": "Honda CIVIC SiR-II (EG)",
+  "label": "civic_sir2_93",
+  "codeHash": "0xE3BFCF74EC951A67",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0022",
+  "notes": "PAL name: Honda Civic VTi"
+ },
+ {
+  "name": "Honda CIVIC Type R (EK)",
+  "label": "civic_r_98",
+  "codeHash": "0xE9EDA71DFE58C8A9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0030"
+ },
+ {
+  "name": "Honda CR-X Del-Sol SiR",
+  "label": "delsol_sir_95",
+  "codeHash": "0xEFD97FC68CA497EE",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0040",
+  "notes": "PAL name: Honda CRX 1.6 VTi; present in NTSC-U obtainable list (13 Honda entries) - not PAL-only"
+ },
+ {
+  "name": "Honda INTEGRA Type R 98 spec",
+  "label": "integra_r_98",
+  "codeHash": "0x65CFCB0E47151872",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0050"
+ },
+ {
+  "name": "Honda NSX Type R",
+  "label": "nsx_r_92",
+  "codeHash": "0xF4DDCFC5FE57DCB4",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0062",
+  "variantLabel": "nsx_r_92_ext",
+  "variantCodeHash": "0x5FE57DCB76475970"
+ },
+ {
+  "name": "Honda NSX Type S Zero",
+  "label": "nsx_s_zero_97",
+  "codeHash": "0xF3BFEB57FCE65AE6",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0064",
+  "variantLabel": "nsx_s_zero_97_ext",
+  "variantCodeHash": "0x57CE65AE7B357B2A"
+ },
+ {
+  "name": "Honda RAYBRIG NSX",
+  "label": "raybrig_nsx_00",
+  "codeHash": "0x69CF9516D53710E9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0069"
+ },
+ {
+  "name": "Honda S2000",
+  "label": "s2000_99",
+  "codeHash": "0x06E6C9830617DCBB",
+  "regions": [
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0086",
+  "notes": "Japanese-spec S2000 (soft top, widest color range)",
+  "variantLabel": "s2000_99_ext",
+  "variantCodeHash": "0x30617DCBD767E90C"
+ },
+ {
+  "name": "Honda S2000 (American spec)",
+  "label": "s2000_a_99",
+  "codeHash": "0xB260C185FC388E72",
+  "regions": [
+   "NTSC-U"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho2093",
+  "notes": "American-spec S2000 (orange indicators, Spa Yellow Pearl)"
+ },
+ {
+  "name": "Honda S2000 (European spec)",
+  "label": "s2000_e_99",
+  "codeHash": "0xB260C185FCB88F72",
+  "regions": [
+   "PAL"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho1093",
+  "notes": "European-spec S2000 (HONDA S2000 badging, Ascari Red)"
+ },
+ {
+  "name": "Honda S2000 LM Race Car",
+  "label": "s2000_lm_race_00",
+  "codeHash": "0x72E6B1D7BFBDF026",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0096"
+ },
+ {
+  "name": "Honda S2000 Type V",
+  "label": "s2000_typev_00",
+  "codeHash": "0x5FE9F9B5F9FDE448",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Honda",
+  "modelFile": "ho0093"
+ },
+ {
+  "name": "Jaguar XJ220 Race Car",
+  "label": "xj220_gt_race_00",
+  "codeHash": "0xFA29BCB7CFDDF023",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Jaguar",
+  "modelFile": "ja0002"
+ },
+ {
+  "name": "Jaguar XJ220 Road Car",
+  "label": "xj220_gt_road_00",
+  "codeHash": "0xFA34BD27AFBDF023",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Jaguar",
+  "modelFile": "ja0003"
+ },
+ {
+  "name": "Jaguar XKR Coupe",
+  "label": "xkr_coupe_00",
+  "codeHash": "0x5FC7BFAF55B6F329",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Jaguar",
+  "modelFile": "ja0007"
+ },
+ {
+  "name": "Lamborghini NOMAD Diablo GT-1 JGTC '00",
+  "label": "diablo_gt_00",
+  "codeHash": "0xE2D9BEFEC4E472A0",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Lamborghini",
+  "modelFile": "lm0001",
+  "notes": "Normal prize car in NTSC-J; hidden (cheat/editor only) in NTSC-U; body removed in PAL"
+ },
+ {
+  "name": "Lancia Delta HF Integrale Rally Car",
+  "label": "delta_hf_integrale_wrc_00",
+  "codeHash": "0x25093846867AF0DB",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Lancia",
+  "modelFile": "la0011"
+ },
+ {
+  "name": "Lancia Stratos",
+  "label": "stratos_00",
+  "codeHash": "0xF4E587A6FE78CC29",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Lancia",
+  "modelFile": "la0007",
+  "notes": "Hidden in NTSC-U/J; body removed in PAL"
+ },
+ {
+  "name": "Lancia Stratos Rally Car",
+  "label": "stratos_wrc_00",
+  "codeHash": "0x6FE795AACBC630AA",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Lancia",
+  "modelFile": "la0008",
+  "notes": "Hidden in NTSC-U/J; body removed in PAL"
+ },
+ {
+  "name": "Lister Storm V12 Race Car",
+  "label": "storm_v12_race_00",
+  "codeHash": "0xC633B4CDD393D5CB",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Lister",
+  "modelFile": "li0002"
+ },
+ {
+  "name": "Lotus Elise 190",
+  "label": "elise_190_00",
+  "codeHash": "0xF3CB7D8BD2C49364",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Lotus",
+  "modelFile": "lo0009",
+  "variantLabel": "elise_190_00_ext",
+  "variantCodeHash": "0xBEDC49365B36344C"
+ },
+ {
+  "name": "Lotus Esprit SPORT 350",
+  "label": "esprit_sport350_00",
+  "codeHash": "0xE2D9B366A563D6C9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Lotus",
+  "modelFile": "lo0017"
+ },
+ {
+  "name": "Lotus Esprit V8 SE",
+  "label": "esprit_v8_se_00",
+  "codeHash": "0x5FF81896DBC632AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Lotus",
+  "modelFile": "lo0019"
+ },
+ {
+  "name": "Lotus Motor Sport Elise",
+  "label": "motersport_elise_00",
+  "codeHash": "0xD7C07F1ADBC6C6E5",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Lotus",
+  "modelFile": "lo0011"
+ },
+ {
+  "name": "Mazda 787B",
+  "label": "_787b_91",
+  "codeHash": "0x30BEDDC37C57DCB3",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0095"
+ },
+ {
+  "name": "Mazda DEMIO GL-X",
+  "label": "demio_glx_00",
+  "codeHash": "0xE9DF7F3F169471A6",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0094"
+ },
+ {
+  "name": "Mazda Eunos Roadster '89",
+  "label": "roadster_89",
+  "codeHash": "0xE1C9CFA65EDE78F0",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0030",
+  "notes": "NTSC-U: MX-5 Miata (NA) '89; PAL: MX-5 (NA) '89; NTSC-J: Eunos Roadster '89",
+  "variantLabel": "roadster_89_ext",
+  "variantCodeHash": "0x65F1478F1A16196E"
+ },
+ {
+  "name": "Mazda Eunos Roadster '93",
+  "label": "roadster_93",
+  "codeHash": "0xE1C9CFA65EDDD96A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0031",
+  "notes": "NTSC-U: MX-5 Miata (NA) '93; PAL: MX-5 (NA) '93"
+ },
+ {
+  "name": "Mazda Eunos Roadster (rear spoiler)",
+  "label": "roadster_89_opt",
+  "codeHash": "0x65F14B8F1A18956E",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0102",
+  "notes": "Unused MX-5 variant (rear spoiler); own body in PAL"
+ },
+ {
+  "name": "Mazda Eunos Roadster J-Limited '91",
+  "label": "roadster_j_lim_91",
+  "codeHash": "0xABC85EEDC4F6762D",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0105",
+  "notes": "Unused MX-5 J-Limited variant (not in NA obtainable list)"
+ },
+ {
+  "name": "Mazda Eunos Roadster J-Limited II '93",
+  "label": "roadster_j_lim2_93",
+  "codeHash": "0xE42F76E275A49B15",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0110",
+  "notes": "Unused MX-5 J-Limited II; own body in PAL"
+ },
+ {
+  "name": "Mazda Eunos Roadster S-Special (rollcage)",
+  "label": "roadster_sspl_96",
+  "codeHash": "0xF913B55E1BE659E8",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0103",
+  "notes": "Unused MX-5 variant (rollcage + Japanese plate); own body in PAL"
+ },
+ {
+  "name": "Mazda Eunos Roadster SR-Limited '97",
+  "label": "roadster_sr_lim_97",
+  "codeHash": "0x2D5542FA3D049B2D",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0108",
+  "notes": "Unused MX-5 SR-Limited variant (not in NA obtainable list)"
+ },
+ {
+  "name": "Mazda Eunos Roadster SR-Limited (GT plate)",
+  "label": "roadster_sr_lmt_97_opt",
+  "codeHash": "0xA7DE49B9D2D14CA3",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0101",
+  "notes": "Unused MX-5 variant (rollcage + Gran Turismo plate); own body in PAL"
+ },
+ {
+  "name": "Mazda Eunos Roadster V-Special II",
+  "label": "roadster_vspl2_95",
+  "codeHash": "0xA3E0AF0DED967631",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0106",
+  "notes": "Unused MX-5 V-Special II; own body in PAL"
+ },
+ {
+  "name": "Mazda Eunos Roadster VR-Limited '96",
+  "label": "roadster_vr_lim_96",
+  "codeHash": "0xB05542FA3D049B2C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0107",
+  "notes": "Unused MX-5 VR-Limited variant (not in NA obtainable list)"
+ },
+ {
+  "name": "Mazda Roadster 1.8 RS",
+  "label": "roadster_18rs_98",
+  "codeHash": "0xF8A0AB863CC659EA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0043",
+  "notes": "NTSC-U: MX-5 Miata 1.8 RS (NB); PAL: MX-5 1.8 RS (NB)",
+  "variantLabel": "roadster_18rs_98_ext",
+  "variantCodeHash": "0x63CC659EBB9E872C"
+ },
+ {
+  "name": "Mazda Roadster RS",
+  "label": "roadster_rs_00",
+  "codeHash": "0xF4CBE09EC5741169",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0096",
+  "notes": "NTSC-U: MX-5 Miata LS; PAL: MX-5 1.8i; NTSC-J: Roadster 1800 RS",
+  "variantLabel": "roadster_rs_00_ext",
+  "variantCodeHash": "0xEC574116AB463AE9"
+ },
+ {
+  "name": "Mazda Roadster RS Original",
+  "label": "roadster_rs_00_org",
+  "codeHash": "0xAC574116AB48B7DA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0104",
+  "notes": "Unused MX-5 Original variant; own body in PAL"
+ },
+ {
+  "name": "Mazda RX-7 LM Race Car",
+  "label": "rx7_lm_race_00",
+  "codeHash": "0x6DBFDF59D43ED026",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0099"
+ },
+ {
+  "name": "Mazda RX-7 Type RS",
+  "label": "rx7_rs_98",
+  "codeHash": "0xF2F0DEFF2E77DE52",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0066",
+  "variantLabel": "rx7_rs_98_ext",
+  "variantCodeHash": "0xF2E77DF2BB288A63"
+ },
+ {
+  "name": "Mazda RX-7 Type RZ",
+  "label": "rx7_rz_00",
+  "codeHash": "0xF2F0DEFF2F57D9C5",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0093",
+  "variantLabel": "rx7_rz_00_ext",
+  "variantCodeHash": "0xF2F57DA9EB288A63"
+ },
+ {
+  "name": "Mazda RX-8",
+  "label": "rx8_01",
+  "codeHash": "0x00078B978717D831",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0100",
+  "variantLabel": "rx8_01_ext",
+  "variantCodeHash": "0x78717D831BFA612D"
+ },
+ {
+  "name": "Mazda SAVANNA RX-7 INFINI III (FC)",
+  "label": "rx7_a3_90",
+  "codeHash": "0x72F0DEFE1677DE1E",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mazda",
+  "modelFile": "ma0056"
+ },
+ {
+  "name": "Mercedes-Benz CL600",
+  "label": "cl600_00",
+  "codeHash": "0x24C7B1B30617D832",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mercedes-Benz",
+  "modelFile": "mb0009"
+ },
+ {
+  "name": "Mercedes-Benz CLK Touring Car (D2 AMG Mercedes)",
+  "label": "clk_race_00",
+  "codeHash": "0x6BBFCB0E3D365126",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mercedes-Benz",
+  "modelFile": "mb0010"
+ },
+ {
+  "name": "Mercedes-Benz CLK55",
+  "label": "clk55_00",
+  "codeHash": "0x63C7B35B56B7D832",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mercedes-Benz",
+  "modelFile": "mb0011"
+ },
+ {
+  "name": "Mercedes-Benz SLK 230 Kompressor",
+  "label": "slk230_komp_00",
+  "codeHash": "0xB0BFC2527CE544C9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mercedes-Benz",
+  "modelFile": "mb0007"
+ },
+ {
+  "name": "Mine's Lancer Evolution VI",
+  "label": "mines_evo6_00",
+  "codeHash": "0xF3BF97DCCDB513E2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mine's",
+  "modelFile": "mn0005"
+ },
+ {
+  "name": "Mine's Skyline GT-R N1 V-spec (R34)",
+  "label": "mines_r34_00",
+  "codeHash": "0x65E77F9377D592A7",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mine's",
+  "modelFile": "mn0004"
+ },
+ {
+  "name": "Mini Cooper 1.3i",
+  "label": "mini_cooper_13i_00",
+  "codeHash": "0x5CCF5B323B75D5C8",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mini",
+  "modelFile": "mr0001"
+ },
+ {
+  "name": "Mitsubishi FTO GP Version R",
+  "label": "fto_gpr_97",
+  "codeHash": "0x74DF7F3F0E58CCEA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0008",
+  "variantLabel": "fto_gpr_97_ext",
+  "variantCodeHash": "0xF0E5938EB3477467"
+ },
+ {
+  "name": "Mitsubishi FTO LM Race Car",
+  "label": "fto_lm_race_00",
+  "codeHash": "0x6DBFDFF97405D026",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0091"
+ },
+ {
+  "name": "Mitsubishi GTO Twin Turbo '95",
+  "label": "gto_tt_95",
+  "codeHash": "0x67E9BEFF4E97DE64",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0032"
+ },
+ {
+  "name": "Mitsubishi GTO Twin Turbo '99",
+  "label": "gto_tt_99",
+  "codeHash": "0x67E9BEFF4E97DE6A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0033"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution IV GSR",
+  "label": "lancer_evo4_96",
+  "codeHash": "0xF2BFAC3A5CB5B5A8",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0049",
+  "variantLabel": "lancer_evo4_96_ext",
+  "variantCodeHash": "0xA5CB5B5A9B2577A3"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution V GSR",
+  "label": "lancer_evo5_gsr_98",
+  "codeHash": "0x25CD5CCE6D83D7E7",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0050",
+  "variantLabel": "lancer_evo5_gsr_98_ext",
+  "variantCodeHash": "0xE6D83D853E565240"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VI GSR",
+  "label": "lancer_evo6_gsr_99",
+  "codeHash": "0xA5CF5CCE6D83D7E8",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0052",
+  "variantLabel": "lancer_evo6_gsr_99_ext",
+  "variantCodeHash": "0xE6D83D8556567240"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VI GSR Tommi Makinen Edition",
+  "label": "lancer_evo6_tommi_gsr_00",
+  "codeHash": "0x9DC2B0D67BCCB0E3",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0089",
+  "variantLabel": "lancer_evo6_tommi_gsr_opt_00",
+  "variantCodeHash": "0x67BCCD0A48741E5D"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VI Rally Car",
+  "label": "evo6_wrc_99",
+  "codeHash": "0x6F6D7FBF2CF77634",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0063"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VI Rally Car (extra)",
+  "label": "evo6_wrc_99_special",
+  "codeHash": "0x352F3D061BA7D062",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0063",
+  "notes": "Extra Evo VI Rally Car (no nameplate, called LANCER in garage); body maintained in PAL"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VI RS",
+  "label": "lancer_evo6_rs_99",
+  "codeHash": "0x2BCB9EBA4CD634AF",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0053"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VII GSR",
+  "label": "lancer_evo7_gsr_01",
+  "codeHash": "0xA5D15CCE6D83D35C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0093",
+  "variantLabel": "lancer_evo7_gsr_01_ext",
+  "variantCodeHash": "0xE6D83D3C96569240"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VII Rally Car Prototype",
+  "label": "lancer_wrc_proto_01",
+  "codeHash": "0x10D09316E3F7C35E",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0094"
+ },
+ {
+  "name": "Mitsubishi Lancer Evolution VII RS",
+  "label": "lancer_evo7_rs_01",
+  "codeHash": "0x23CBA2BA4CD63027",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mitsubishi",
+  "modelFile": "mi0095"
+ },
+ {
+  "name": "MUGEN S2000",
+  "label": "mugen_s2000_00",
+  "codeHash": "0x5FE6DB427574D1A7",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Mugen",
+  "modelFile": "mu0012"
+ },
+ {
+  "name": "NISMO 400R",
+  "label": "nismo400r_00",
+  "codeHash": "0xEDDED1834D15B2A9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nismo",
+  "modelFile": "nm0003"
+ },
+ {
+  "name": "NISMO GT-R LM Road Car (R33)",
+  "label": "nismo_gtr_lm_00",
+  "codeHash": "0xE7F55EBA1CF5941F",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nismo",
+  "modelFile": "nm0007"
+ },
+ {
+  "name": "NISMO SKYLINE GT-R R-tune (R34)",
+  "label": "r34_gtr_rtune_00",
+  "codeHash": "0x65B7B87C92B4D569",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nismo",
+  "modelFile": "nm0006"
+ },
+ {
+  "name": "NISMO SKYLINE GT-R S-tune (R32)",
+  "label": "r32_gtr_stune_00",
+  "codeHash": "0x65B8B87C82B4D569",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nismo",
+  "modelFile": "nm0005"
+ },
+ {
+  "name": "Nissan 180SX Type X",
+  "label": "_180sx_x_96",
+  "codeHash": "0xB861CFC5FF88F48E",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0159"
+ },
+ {
+  "name": "Nissan CALSONIC SKYLINE GT",
+  "label": "calsonic_gtr_00",
+  "codeHash": "0x69D2EECE5D265427",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0156"
+ },
+ {
+  "name": "Nissan Fairlady Z Version R TwinTurbo 2 by 2",
+  "label": "z_r_2by2_tt_98",
+  "codeHash": "0x62F2DF0324963491",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0027"
+ },
+ {
+  "name": "Nissan Fairlady Z Version S TwinTurbo 2seater",
+  "label": "z_s_2seat_tt_98",
+  "codeHash": "0xE5CF16EA4DD3C971",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0026"
+ },
+ {
+  "name": "Nissan LOCTITE ZEXEL GT-R GT",
+  "label": "loctite_gtr_00",
+  "codeHash": "0xF4CB94BEB5545564",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0157"
+ },
+ {
+  "name": "Nissan PENNZOIL NISMO GT-R GT",
+  "label": "penzoil_gtr_99",
+  "codeHash": "0xE9D9953AD4B5BB70",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0141"
+ },
+ {
+  "name": "Nissan R390 GT1 Race Car",
+  "label": "r390_race_98",
+  "codeHash": "0xB0BFCB0E7A462994",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0062"
+ },
+ {
+  "name": "Nissan R390 GT1 Road Car",
+  "label": "r390_road_98",
+  "codeHash": "0xB0BFCB7E5AD62994",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0060"
+ },
+ {
+  "name": "Nissan RAZO C-WEST SILVIA GT",
+  "label": "razo_silvia_01",
+  "codeHash": "0xF3D3C94632573420",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0164"
+ },
+ {
+  "name": "Nissan SILVIA K's 1800cc (S13)",
+  "label": "s13_ks_88",
+  "codeHash": "0xF362CEFEBE77DDA9",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0065"
+ },
+ {
+  "name": "Nissan SILVIA K's 2000cc (S13)",
+  "label": "s13_ks_91",
+  "codeHash": "0xF362CEFEBE77DE1F",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0066"
+ },
+ {
+  "name": "Nissan SILVIA K's AERO (S14)",
+  "label": "s14_ks_aero_96",
+  "codeHash": "0xF3BF9AD6C90E74AB",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0074"
+ },
+ {
+  "name": "Nissan SILVIA SPEC R AERO",
+  "label": "s15_specr_aero_99",
+  "codeHash": "0x0932EA062D35F62E",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0087"
+ },
+ {
+  "name": "Nissan SILVIA Varietta",
+  "label": "silvia_varietta_00",
+  "codeHash": "0xACBD71829A53D7A2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0158"
+ },
+ {
+  "name": "Nissan SKYLINE GT-R M-spec (R34)",
+  "label": "r34_gtr_m_01",
+  "codeHash": "0x5FCFD3963ED6250B",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0165",
+  "notes": "Unused/hidden; own body in PAL; obtainable via memory-card trade"
+ },
+ {
+  "name": "Nissan SKYLINE GT-R V-spec (R34)",
+  "label": "r34_gtr_v_99",
+  "codeHash": "0x5FCFD39641962993",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0137"
+ },
+ {
+  "name": "Nissan SKYLINE GT-R V-spec II (R34)",
+  "label": "r34_gtr_v2_00",
+  "codeHash": "0xE7E9CB21C57E455F",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0160",
+  "variantLabel": "r34_gtr_v2_00_ext",
+  "variantCodeHash": "0xF457E4560A781926"
+ },
+ {
+  "name": "Nissan SKYLINE GT-R Vspec (R33)",
+  "label": "r33_gtr_v_97",
+  "codeHash": "0xDFCFD39641662990",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0122"
+ },
+ {
+  "name": "Nissan SKYLINE GT-R Vspec II (R32)",
+  "label": "r32_gtr_v2_00",
+  "codeHash": "0xE7E9CB21B57E44DF",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0105",
+  "variantLabel": "r32_gtr_v2_00_ext",
+  "variantCodeHash": "0xF357E44E0A781926"
+ },
+ {
+  "name": "Nissan SKYLINE GTS-t Type M (R32)",
+  "label": "r32_gtst_m_91",
+  "codeHash": "0xE7E9CFCA6CDE4960",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0108"
+ },
+ {
+  "name": "Nissan Z Concept",
+  "label": "z_detroitver_01",
+  "codeHash": "0x6FDF97A15CA4956A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Nissan",
+  "modelFile": "ni0163"
+ },
+ {
+  "name": "Opel Astra Touring Car (Opel Team Phoenix)",
+  "label": "opel_astra_race_00",
+  "codeHash": "0x59B096C13AD65722",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Opel",
+  "modelFile": "op0011",
+  "notes": "PAL English swaps to Vauxhall Astra Touring Car"
+ },
+ {
+  "name": "Opel Calibra Touring Car",
+  "label": "opel_calibra_race_95",
+  "codeHash": "0x94AC8A9D4BFF636A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Opel",
+  "modelFile": "op0003",
+  "notes": "PAL English swaps to Vauxhall Calibra Touring Car (in-game misspelled Caribra)"
+ },
+ {
+  "name": "Opel Speedster",
+  "label": "opel_speedster_00",
+  "codeHash": "0x34B9B13DC4565466",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Opel",
+  "modelFile": "op0010",
+  "notes": "PAL English (EN-GB) swaps to Vauxhall VX220; Opel form used in NTSC and PAL non-English"
+ },
+ {
+  "name": "Pagani Zonda C12",
+  "label": "zonda_c12_00",
+  "codeHash": "0x64C37F1B56673427",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Pagani",
+  "modelFile": "pg0001"
+ },
+ {
+  "name": "Pagani Zonda C12S",
+  "label": "zonda_c12s_00",
+  "codeHash": "0x61BF8DAECE25D3E2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Pagani",
+  "modelFile": "pg0002"
+ },
+ {
+  "name": "Pagani Zonda Race Car",
+  "label": "zonda_race_00",
+  "codeHash": "0x61BFCB34EC65D3E2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Pagani",
+  "modelFile": "pg0003"
+ },
+ {
+  "name": "Panoz Esperante GTR-1",
+  "label": "panoz_esperante_race_98",
+  "codeHash": "0x15A5C5032EF30671",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Panoz",
+  "modelFile": "pa0001"
+ },
+ {
+  "name": "Peugeot 206 Rally Car",
+  "label": "_206_wrc_99",
+  "codeHash": "0x306D7FBF2CE65492",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Peugeot",
+  "modelFile": "pe0007",
+  "notes": "Esso livery NTSC-J/PAL; Exxon livery NTSC-U (same label)"
+ },
+ {
+  "name": "Peugeot 206 S16",
+  "label": "_206_s16_00",
+  "codeHash": "0x306D7F9B1735D009",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Peugeot",
+  "modelFile": "pe0005"
+ },
+ {
+  "name": "F090/S",
+  "label": "mclaren_mp4_5b",
+  "codeHash": "0x65DD949274D5735B",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Polyphony Digital",
+  "modelFile": "ml0003",
+  "notes": "F090/S; PAL body replaced - exclude from PAL Add-All"
+ },
+ {
+  "name": "F094/H",
+  "label": "williams_fw16b",
+  "codeHash": "0xE1DBE49E2D89F696",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Polyphony Digital",
+  "modelFile": "wl0002",
+  "notes": "F094/H; PAL body replaced - exclude from PAL Add-All"
+ },
+ {
+  "name": "F094/S",
+  "label": "williams_fw16a",
+  "codeHash": "0xE1DBE49A2D89F695",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Polyphony Digital",
+  "modelFile": "wl0003",
+  "notes": "PAL name: Polyphony001 (same label/code; PAL colors differ)"
+ },
+ {
+  "name": "F686/M",
+  "label": "williams_fw11",
+  "codeHash": "0x69C3B7C6045B13E7",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Polyphony Digital",
+  "modelFile": "wl0001",
+  "notes": "F686/M; PAL body replaced (Daihatsu) - exclude from PAL Add-All"
+ },
+ {
+  "name": "F687/S",
+  "label": "lotus_99t",
+  "codeHash": "0x6CDFD3AF3BEE5EB2",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Polyphony Digital",
+  "modelFile": "lo0024",
+  "notes": "F687/S; PAL body replaced - exclude from PAL Add-All"
+ },
+ {
+  "name": "F688/S",
+  "label": "mclaren_mp4_4",
+  "codeHash": "0xF2CBBB260CE9AAE4",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Polyphony Digital",
+  "modelFile": "ml0002",
+  "notes": "PAL name: Polyphony002 (same label/code; PAL colors differ)"
+ },
+ {
+  "name": "Porsche 911 GT3 (996)",
+  "label": "_996_gt3",
+  "codeHash": "0x74BEE5CB6BF9FA35",
+  "regions": [
+   "NTSC-U",
+   "NTSC-J"
+  ],
+  "hidden": true,
+  "manufacturer": "Porsche",
+  "modelFile": "po0001",
+  "notes": "Hidden in NTSC-U and NTSC-J (cheat/editor only); body removed in PAL. Freeze risk reported with some hybrid combos - use stock template only"
+ },
+ {
+  "name": "Renault Clio Sport Race Car",
+  "label": "clio_sport_race_00",
+  "codeHash": "0x66AC9ECD3BF5F5E7",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Renault",
+  "modelFile": "re0012"
+ },
+ {
+  "name": "Renault Clio Sport V6 24V",
+  "label": "clio_sport_v6_00",
+  "codeHash": "0x75EE9AB2B5D3D528",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Renault",
+  "modelFile": "re0011"
+ },
+ {
+  "name": "RUF 3400S",
+  "label": "_3400s_00",
+  "codeHash": "0x5F66D1830E77D95C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "RUF",
+  "modelFile": "ru0008",
+  "variantLabel": "_3400s_00_ext",
+  "variantCodeHash": "0x30E77DA351EFE98C"
+ },
+ {
+  "name": "RUF CTR2",
+  "label": "ctr2_00",
+  "codeHash": "0x04758FA72657D830",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "RUF",
+  "modelFile": "ru0003"
+ },
+ {
+  "name": "RUF RGT",
+  "label": "r_gt_00",
+  "codeHash": "0x04D7CAFE7E97D830",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "RUF",
+  "modelFile": "ru0010"
+ },
+ {
+  "name": "Shelby Cobra",
+  "label": "cobra_67",
+  "codeHash": "0xD3C7BF172C37DB39",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Shelby",
+  "modelFile": "sh0001"
+ },
+ {
+  "name": "Spoon Civic Type-R",
+  "label": "spoon_civic_00",
+  "codeHash": "0x5FC7BD263B85D427",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Spoon",
+  "modelFile": "sp0001"
+ },
+ {
+  "name": "Spoon S2000",
+  "label": "spoon_s2000_00",
+  "codeHash": "0x5FE6DB8EA525D427",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Spoon",
+  "modelFile": "sp0003"
+ },
+ {
+  "name": "Spoon S2000 Race Car",
+  "label": "spoon_s2000_race_00",
+  "codeHash": "0x292FAAC93BEEF3E5",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Spoon",
+  "modelFile": "sp0004"
+ },
+ {
+  "name": "Subaru IMPREZA LM Race Car",
+  "label": "impreza_lm_race_00",
+  "codeHash": "0xE2ADACD96C6411E0",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0098"
+ },
+ {
+  "name": "Subaru IMPREZA Premium Sport Coupe 22B-STi Version",
+  "label": "impreza_22b_98",
+  "codeHash": "0xFAC3914A7B35F96A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0007"
+ },
+ {
+  "name": "Subaru IMPREZA Rally Car",
+  "label": "impreza_wrc_99",
+  "codeHash": "0xFAC395927B55F96B",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0039"
+ },
+ {
+  "name": "Subaru IMPREZA Rally Car prototype",
+  "label": "impreza_wrc_prot_01",
+  "codeHash": "0xDAB0A92ED4B4C724",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0097"
+ },
+ {
+  "name": "Subaru IMPREZA SEDAN WRX STi",
+  "label": "impreza_wrx_00",
+  "codeHash": "0xFAC3959E7DF5F4E2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0095",
+  "variantLabel": "impreza_wrx_00_ext",
+  "variantCodeHash": "0xE7DF5F4E3BA5B639"
+ },
+ {
+  "name": "Subaru IMPREZA SEDAN WRX STi Version VI",
+  "label": "impreza_wrx_99",
+  "codeHash": "0xFAC395E67DF5F96B",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0021",
+  "variantLabel": "impreza_wrx_99_ext",
+  "variantCodeHash": "0x67DF5F96CBA5B63E"
+ },
+ {
+  "name": "Subaru IMPREZA SPORTS WAGON WRX STi",
+  "label": "impreza_wg_wrx_00",
+  "codeHash": "0x52395B82C57730A3",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0096"
+ },
+ {
+  "name": "Subaru IMPREZA WAGON WRX STi Version VI",
+  "label": "impreza_wg_wrx_99",
+  "codeHash": "0x5B395B82C577352C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0030",
+  "variantLabel": "impreza_wg_wrx_99_ext",
+  "variantCodeHash": "0x2C577352DF2D122C"
+ },
+ {
+  "name": "Subaru LEGACY B4 BLITZEN",
+  "label": "legacy_b4_blitzen_00",
+  "codeHash": "0xE0B59BBD5C767DBA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0094",
+  "variantLabel": "legacy_b4_blitzen_00_ext",
+  "variantCodeHash": "0xD5C917DBBA04D62F"
+ },
+ {
+  "name": "Subaru LEGACY B4 RSK",
+  "label": "legacy_b4_rsk_98",
+  "codeHash": "0xE853592E7B945B27",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0081"
+ },
+ {
+  "name": "Subaru LEGACY TOURING WAGON GT-B",
+  "label": "legacy_gtb_96",
+  "codeHash": "0xE3F37F664B2496A6",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Subaru",
+  "modelFile": "sb0074"
+ },
+ {
+  "name": "Suzuki ALTO WORKS SUZUKI SPORTS LIMITED",
+  "label": "altoworks_sport_ltd_97",
+  "codeHash": "0xEED9653AA9A5278A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Suzuki",
+  "modelFile": "sz0004",
+  "variantLabel": "altoworks_sport_ltd_97_ext",
+  "variantCodeHash": "0x169A5278BAE712C8"
+ },
+ {
+  "name": "Suzuki ESCUDO Pikes Peak Version",
+  "label": "escudo_pikespeak_00",
+  "codeHash": "0x5FCBAEC19B76DE7F",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Suzuki",
+  "modelFile": "sz0013"
+ },
+ {
+  "name": "Tickford Falcon XR8 Race Car",
+  "label": "falcon_xr8_race_00",
+  "codeHash": "0xAC21A49DBBA3D814",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Tickford",
+  "modelFile": "tf0001"
+ },
+ {
+  "name": "Tom's X540 CHASER",
+  "label": "toms_chaser_00",
+  "codeHash": "0xE3D19CFE0555951F",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Tom's",
+  "modelFile": "tm0005"
+ },
+ {
+  "name": "Tommy kaira ZZII",
+  "label": "zz2_00",
+  "codeHash": "0x000797D7A657D830",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Tommy kaira",
+  "modelFile": "tk0006"
+ },
+ {
+  "name": "Tommy kaira ZZS",
+  "label": "zzs_00",
+  "codeHash": "0x00089BD7AE77D830",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Tommy kaira",
+  "modelFile": "tk0008"
+ },
+ {
+  "name": "Toyota ALTEZZA AS200",
+  "label": "altezza_as200_98",
+  "codeHash": "0xE5549146AC773B68",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0004",
+  "notes": "NTSC-U name: Lexus IS; Toyota Altezza AS200 in NTSC-J/PAL (same label)"
+ },
+ {
+  "name": "Toyota ALTEZZA LM Race Car",
+  "label": "altezza_lm_race_00",
+  "codeHash": "0x9EACB4A6146411E1",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0140"
+ },
+ {
+  "name": "Toyota ALTEZZA RS200",
+  "label": "altezza_rs200_98",
+  "codeHash": "0xE5879146AC773B68",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0005"
+ },
+ {
+  "name": "Toyota AUTOBACS APEX MR-S GT",
+  "label": "mrs_autobacs_00",
+  "codeHash": "0xF4EB10C5D5B3D0AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0135"
+ },
+ {
+  "name": "Toyota Castrol Tom's SUPRA",
+  "label": "castrol_supra_00",
+  "codeHash": "0x66299F0ECB863426",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0114"
+ },
+ {
+  "name": "Toyota CELICA GT-FOUR (ST205)",
+  "label": "celica_gt_four_95",
+  "codeHash": "0x36A36732AC9414AC",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0028",
+  "variantLabel": "celica_gt_four_95_ext",
+  "variantCodeHash": "0x2AC9414ADCE3B2E7"
+ },
+ {
+  "name": "Toyota CELICA Rally Car",
+  "label": "celica_wrc_00",
+  "codeHash": "0xE3C37FE58AB49364",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0032"
+ },
+ {
+  "name": "Toyota CELICA SS-II",
+  "label": "celica_ss2_99",
+  "codeHash": "0xE3C37FC4849497ED",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0037",
+  "variantLabel": "celica_ss2_99_ext",
+  "variantCodeHash": "0x2049497EEA35B471"
+ },
+ {
+  "name": "Toyota CELICA SS-II (ST202)",
+  "label": "celica_ss2_97",
+  "codeHash": "0xE3C37FC4749497EB",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0142"
+ },
+ {
+  "name": "Toyota COROLLA Rally Car",
+  "label": "corolla_wrc_99",
+  "codeHash": "0x6CC395624B7638AF",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0136"
+ },
+ {
+  "name": "Toyota DENSO SARD SUPRA GT",
+  "label": "denso_supra_00",
+  "codeHash": "0xDFE7ED125295B527",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0117"
+ },
+ {
+  "name": "Toyota GT-ONE (TS020) Race Car",
+  "label": "gt_one_race_99",
+  "codeHash": "0x65BFE02D7C03D8B0",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0056",
+  "notes": "Esso livery NTSC-J/PAL; Exxon livery NTSC-U (same label)"
+ },
+ {
+  "name": "Toyota GT-ONE (TS020) Road Car",
+  "label": "gt_one_road_99",
+  "codeHash": "0x65BFE0C95BE3D8B0",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0141"
+ },
+ {
+  "name": "Toyota MR-S S EDITION",
+  "label": "mrs_sedition_99",
+  "codeHash": "0xE4DF97069513D9AB",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0084"
+ },
+ {
+  "name": "Toyota MR2 G-Limited",
+  "label": "mr2_glimited_98",
+  "codeHash": "0x69E6C75DEFC3D6AE",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0076"
+ },
+ {
+  "name": "Toyota MR2 GT-S",
+  "label": "mr2_gts_98",
+  "codeHash": "0xF2657F3F4E78C06E",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0078"
+ },
+ {
+  "name": "Toyota SPRINTER TRUENO GT-APEX (AE86 Type I)",
+  "label": "trueno_gt_apex_85",
+  "codeHash": "0x4D346D5D8E05D42C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0125"
+ },
+ {
+  "name": "Toyota SPRINTER TRUENO GT-APEX S.S. version",
+  "label": "trueno_gt_apex_shigeno_00",
+  "codeHash": "0xE1C0539C4B85DE21",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0139"
+ },
+ {
+  "name": "Toyota SUPRA RZ",
+  "label": "supra_rz_97",
+  "codeHash": "0xF0E586FF2FE099B1",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0110",
+  "variantLabel": "supra_rz_97_ext",
+  "variantCodeHash": "0xF301699B2B07D4E3"
+ },
+ {
+  "name": "Toyota SUPRA SZ-R",
+  "label": "supra_szr_97",
+  "codeHash": "0x72C37F9FF9E65A2F",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0113"
+ },
+ {
+  "name": "Toyota VITZ Euro Edition",
+  "label": "vitz_euro_00",
+  "codeHash": "0x7ABF97AF7866B2AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0138"
+ },
+ {
+  "name": "Toyota VITZ RS 1.5",
+  "label": "vitz_rs15_00",
+  "codeHash": "0x7ABFCB9B5A26B2AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Toyota",
+  "modelFile": "ty0137",
+  "variantLabel": "vitz_rs15_00_ext",
+  "variantCodeHash": "0xB7526B2AB3A5792D"
+ },
+ {
+  "name": "TRD CELICA TRD Sports M",
+  "label": "trd_celica_sportm_00",
+  "codeHash": "0xA641872EB4D12F3C",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "TRD",
+  "modelFile": "tr0006"
+ },
+ {
+  "name": "TVR Griffith 500",
+  "label": "griffith_500_00",
+  "codeHash": "0xF4DB8B4A9CB4B1E4",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "TVR",
+  "modelFile": "tv0011",
+  "variantLabel": "griffith_500_00_ext",
+  "variantCodeHash": "0xA9CB4B1E5B476B28"
+ },
+ {
+  "name": "TVR Speed 12",
+  "label": "cerbera_speed12_00",
+  "codeHash": "0xA2B17CAE458411C3",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "TVR",
+  "modelFile": "tv0015"
+ },
+ {
+  "name": "TVR Tuscan Speed 6",
+  "label": "tuscan_speed6_00",
+  "codeHash": "0xF9D58105E51413DF",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "TVR",
+  "modelFile": "tv0017"
+ },
+ {
+  "name": "Vauxhall Astra Touring Car (Opel Team Phoenix)",
+  "label": "vauxhall_astra_race_00",
+  "codeHash": "0x9621A4E39E8C7427",
+  "regions": [
+   "PAL"
+  ],
+  "hidden": false,
+  "manufacturer": "Vauxhall",
+  "modelFile": "va0011",
+  "notes": "PAL English only (EN-GB)"
+ },
+ {
+  "name": "Vauxhall Calibra Touring Car",
+  "label": "vauxhall_calibra_race_95",
+  "codeHash": "0xD835E48AD334A286",
+  "regions": [
+   "PAL"
+  ],
+  "hidden": false,
+  "manufacturer": "Vauxhall",
+  "modelFile": "va0003",
+  "notes": "PAL English only (EN-GB); in-game misspelled Caribra"
+ },
+ {
+  "name": "Vauxhall VX220",
+  "label": "vauxhall_vx220_00",
+  "codeHash": "0x62E4A56AECA41369",
+  "regions": [
+   "PAL"
+  ],
+  "hidden": false,
+  "manufacturer": "Vauxhall",
+  "modelFile": "va0012",
+  "notes": "PAL English only (EN-GB); body present on NTSC discs but not obtainable there normally"
+ },
+ {
+  "name": "Volkswagen Lupo Cup car",
+  "label": "lupo_cup_00",
+  "codeHash": "0xF0DF7F1F5E9CB36A",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Volkswagen",
+  "modelFile": "vw0026"
+ },
+ {
+  "name": "Volkswagen New Beetle 2.0",
+  "label": "beetle_20_00",
+  "codeHash": "0xF4D996FB653431A2",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Volkswagen",
+  "modelFile": "vw0020"
+ },
+ {
+  "name": "Volkswagen New Beetle Cup car",
+  "label": "beetle_cup_00",
+  "codeHash": "0x6CCB7F461C4491AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Volkswagen",
+  "modelFile": "vw0024"
+ },
+ {
+  "name": "Volkswagen New Beetle RSi",
+  "label": "beetle_rsi_00",
+  "codeHash": "0x6CCB7FBE2B6491AA",
+  "regions": [
+   "NTSC-U",
+   "PAL",
+   "NTSC-J"
+  ],
+  "hidden": false,
+  "manufacturer": "Volkswagen",
+  "modelFile": "vw0025"
+ }
+]

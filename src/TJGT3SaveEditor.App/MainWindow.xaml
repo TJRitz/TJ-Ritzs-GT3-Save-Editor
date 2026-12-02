@@ -1,0 +1,206 @@
+<Window x:Class="TJGT3SaveEditor.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:TJGT3SaveEditor.App"
+        Title="TJ Ritz's GT3 Save Editor" Width="1180" Height="760" MinWidth="980" MinHeight="620">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,10">
+            <TextBlock Text="TJ Ritz's GT3 Save Editor" FontSize="24" FontWeight="Bold" />
+            <TextBlock Text="Gran Turismo 3 — every car in your garage with one click." Style="{StaticResource MutedText}" FontSize="13" />
+        </StackPanel>
+
+        <!-- Toolbar -->
+        <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,0,0,10">
+            <StackPanel>
+                <WrapPanel>
+                    <Button Content="Open PCSX2 Card…" Style="{StaticResource PrimaryButton}" Margin="0,0,8,6" Click="OpenCard_Click" />
+                    <Button Content="Find My PCSX2 Card" Style="{StaticResource GhostButton}" Margin="0,0,8,6" Click="FindCard_Click" />
+                    <Button Content="Open File…" Style="{StaticResource GhostButton}" Margin="0,0,8,6" Click="OpenFile_Click" />
+                    <Button Content="Open Folder…" Style="{StaticResource GhostButton}" Margin="0,0,8,6" Click="OpenFolder_Click" />
+                    <Button Content="Save" Style="{StaticResource PrimaryButton}" Margin="0,0,8,6" Click="Save_Click"
+                            IsEnabled="{Binding IsDirty}" />
+                </WrapPanel>
+                <WrapPanel Margin="0,2,0,0">
+                    <TextBlock Text="{Binding SaveTitle}" FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,0,10,0" />
+                    <Border Style="{StaticResource Badge}" Margin="0,0,6,0">
+                        <TextBlock Text="{Binding RegionText}" FontSize="11" />
+                    </Border>
+                    <Border Style="{StaticResource Badge}" Margin="0,0,6,0">
+                        <TextBlock Text="{Binding CrcText}" FontSize="11" />
+                    </Border>
+                    <Border Style="{StaticResource Badge}">
+                        <TextBlock Text="{Binding CarCountText}" FontSize="11" />
+                    </Border>
+                </WrapPanel>
+                <TextBlock Text="{Binding RegionWarning}" Foreground="{StaticResource WarnBrush}" Margin="0,6,0,0"
+                           Visibility="{Binding RegionWarning, Converter={x:Static local:StringToVisibility.Instance}}" />
+            </StackPanel>
+        </Border>
+
+        <!-- Tabs -->
+        <TabControl Grid.Row="2" Background="Transparent" BorderThickness="0">
+            <TabItem Header="Garage">
+                <Border Style="{StaticResource Card}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="320" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <Grid Grid.Row="0" Grid.Column="0" Margin="0,0,12,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox Grid.Column="0" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"
+                                     ToolTip="Search cars by name or label" />
+                            <TextBlock Grid.Column="1" Text="{Binding CarCountText}" Style="{StaticResource MutedText}"
+                                       VerticalAlignment="Center" Margin="10,0,0,0" />
+                        </Grid>
+
+                        <DataGrid Grid.Row="1" Grid.Column="0" Margin="0,0,12,0"
+                                  ItemsSource="{Binding Cars}" SelectedItem="{Binding SelectedCar}">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="#" Binding="{Binding Slot}" Width="44" />
+                                <DataGridTextColumn Header="Car" Binding="{Binding Name}" Width="*" />
+                                <DataGridTextColumn Header="Label" Binding="{Binding Label}" Width="170" />
+                                <DataGridTextColumn Header="Color" Binding="{Binding ColorHex}" Width="150" />
+                                <DataGridTextColumn Header="Power Mod" Binding="{Binding PowerModifier}" Width="90" />
+                                <DataGridTextColumn Header="Odometer" Binding="{Binding TravelMeter}" Width="90" />
+                                <DataGridTextColumn Header="" Binding="{Binding HiddenMark}" Width="60" />
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                        <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,12,12,0">
+                            <Button Content="ADD ALL CARS TO GARAGE" Style="{StaticResource HeroButton}"
+                                    Click="AddAll_Click" IsEnabled="{Binding HasSave}" HorizontalAlignment="Stretch" />
+                            <CheckBox Content="Include hidden cars (Diablo, 911 GT3, Stratos, unused variants)" IsChecked="{Binding IncludeHidden}"
+                                      Margin="0,8,0,0" Foreground="{StaticResource TextBrush}" />
+                            <WrapPanel Margin="0,8,0,0">
+                                <Button Content="Duplicate" Style="{StaticResource GhostButton}" Margin="0,0,6,6" Click="Duplicate_Click" IsEnabled="{Binding HasSave}" />
+                                <Button Content="Delete" Style="{StaticResource GhostButton}" Margin="0,0,6,6" Click="Delete_Click" IsEnabled="{Binding HasSave}" />
+                                <Button Content="Export Car…" Style="{StaticResource GhostButton}" Margin="0,0,6,6" Click="ExportCar_Click" IsEnabled="{Binding HasSave}" />
+                                <Button Content="Import Car…" Style="{StaticResource GhostButton}" Margin="0,0,6,6" Click="ImportCar_Click" IsEnabled="{Binding HasSave}" />
+                            </WrapPanel>
+                        </StackPanel>
+
+                        <Border Grid.Row="0" Grid.RowSpan="3" Grid.Column="1" Background="{StaticResource PanelAltBrush}"
+                                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" CornerRadius="10" Padding="12">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <TextBlock Text="{Binding SelectedCarDetails}" FontFamily="Consolas" FontSize="12" TextWrapping="Wrap" />
+                            </ScrollViewer>
+                        </Border>
+                    </Grid>
+                </Border>
+            </TabItem>
+
+            <TabItem Header="Career">
+                <Border Style="{StaticResource Card}">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <StackPanel>
+                            <TextBlock Text="Credits" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,6" />
+                            <WrapPanel>
+                                <TextBox Width="180" Text="{Binding CreditsText, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,8,6" />
+                                <Button Content="Set Credits" Style="{StaticResource GhostButton}" Margin="0,0,8,6" Click="SetCredits_Click" IsEnabled="{Binding HasSave}" />
+                                <Button Content="Max Credits (99,999,999)" Style="{StaticResource PrimaryButton}" Margin="0,0,8,6" Click="MaxCredits_Click" IsEnabled="{Binding HasSave}" />
+                            </WrapPanel>
+
+                            <TextBlock Text="Career stats" FontSize="16" FontWeight="SemiBold" Margin="0,14,0,6" />
+                            <WrapPanel>
+                                <Border Style="{StaticResource Badge}" Margin="0,0,6,6"><TextBlock><Run Text="Days: " /><Run Text="{Binding Days}" /></TextBlock></Border>
+                                <Border Style="{StaticResource Badge}" Margin="0,0,6,6"><TextBlock><Run Text="Races: " /><Run Text="{Binding Races}" /></TextBlock></Border>
+                                <Border Style="{StaticResource Badge}" Margin="0,0,6,6"><TextBlock><Run Text="Wins: " /><Run Text="{Binding Wins}" /></TextBlock></Border>
+                                <Border Style="{StaticResource Badge}" Margin="0,0,6,6"><TextBlock><Run Text="Trophies: " /><Run Text="{Binding Trophies}" /></TextBlock></Border>
+                                <Border Style="{StaticResource Badge}" Margin="0,0,6,6"><TextBlock><Run Text="Bonus cars: " /><Run Text="{Binding BonusCars}" /></TextBlock></Border>
+                            </WrapPanel>
+
+                            <TextBlock Text="Licenses" FontSize="16" FontWeight="SemiBold" Margin="0,14,0,6" />
+                            <WrapPanel>
+                                <TextBlock Text="{Binding MedalSummary}" VerticalAlignment="Center" Margin="0,0,10,6" />
+                                <Button Content="Gold All Licenses" Style="{StaticResource PrimaryButton}" Margin="0,0,8,6" Click="GoldLicenses_Click" IsEnabled="{Binding HasSave}" />
+                            </WrapPanel>
+                            <ItemsControl ItemsSource="{Binding LicenseGroups}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Margin="0,8,0,0">
+                                            <TextBlock Text="{Binding Name}" FontWeight="SemiBold" />
+                                            <ItemsControl ItemsSource="{Binding Tests}">
+                                                <ItemsControl.ItemsPanel>
+                                                    <ItemsPanelTemplate>
+                                                        <WrapPanel />
+                                                    </ItemsPanelTemplate>
+                                                </ItemsControl.ItemsPanel>
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate>
+                                                        <StackPanel Margin="0,4,8,0" Width="118">
+                                                            <TextBlock Text="{Binding TestName}" Style="{StaticResource MutedText}" FontSize="11" />
+                                                            <ComboBox SelectedValue="{Binding Medal}" SelectedValuePath="Content">
+                                                                <ComboBoxItem Content="None" />
+                                                                <ComboBoxItem Content="Bronze" />
+                                                                <ComboBoxItem Content="Silver" />
+                                                                <ComboBoxItem Content="Gold" />
+                                                            </ComboBox>
+                                                        </StackPanel>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Border>
+            </TabItem>
+
+            <TabItem Header="Updates &amp; Help">
+                <Border Style="{StaticResource Card}">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <StackPanel>
+                            <TextBlock Text="First time? Start here" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,6" />
+                            <TextBlock TextWrapping="Wrap" Margin="0,0,0,10">
+                                1. Boot Gran Turismo 3 in PCSX2 and create a save (Simulation Mode → save to Memory Card 1).&#x0a;
+                                2. Close PCSX2 (or pause it) so the card file is not locked.&#x0a;
+                                3. Click "Find My PCSX2 Card" — PCSX2 keeps cards in Documents\PCSX2\memcards (Mcd001.ps2), or the memcards folder next to PCSX2 itself.&#x0a;
+                                4. Open the card, hit ADD ALL CARS TO GARAGE, then Save. The editor backs up your card first, every time.&#x0a;
+                                5. Boot GT3 in PCSX2 again and check your garage.
+                            </TextBlock>
+                            <TextBlock Text="What's in v1.0.0" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,6" />
+                            <TextBlock TextWrapping="Wrap" Margin="0,0,0,10">
+                                • Add All Cars: one stock example of every car valid for your save's region (hidden NTSC cars included), respecting the 200-car garage cap.&#x0a;
+                                • Garage: browse by name, duplicate, delete, export/import single cars (.gt3car).&#x0a;
+                                • Career: set/max credits, gold all 48 license tests or set medals per test.&#x0a;
+                                • Opens PCSX2 .ps2/.mcd cards and folder cards, .psu files, extracted save folders, and raw GAMEDATA.&#x0a;
+                                • Safety: automatic timestamped backup before every write; checksum validated on open and rebuilt on save; untouched saves round-trip byte-identical.
+                            </TextBlock>
+                            <TextBlock Text="Good to know" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,6" />
+                            <TextBlock TextWrapping="Wrap">
+                                • Region matters: each GT3 disc reads only its own save folder, so the editor detects your region and only adds cars that exist in it.&#x0a;
+                                • Added cars are stock. Hybrid part mixing is deliberately not in v1 — invalid part combos can freeze the game.&#x0a;
+                                • Your region is auto-detected from the save folder and language; NTSC-U is the expected default.&#x0a;
+                                • Free and open source (zlib). Built by TJ Ritz.
+                            </TextBlock>
+                            <TextBlock Text="{Binding CatalogSummary}" Style="{StaticResource MutedText}" Margin="0,12,0,0" />
+                        </StackPanel>
+                    </ScrollViewer>
+                </Border>
+            </TabItem>
+        </TabControl>
+
+        <!-- Status -->
+        <TextBlock Grid.Row="3" Text="{Binding StatusText}" Style="{StaticResource MutedText}" Margin="0,10,0,0" TextWrapping="Wrap" />
+    </Grid>
+</Window>
