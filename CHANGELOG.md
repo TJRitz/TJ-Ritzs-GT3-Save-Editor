@@ -32,3 +32,8 @@ from here.
   stored payload.
 - Stock templates only in v1 — hybrid part mixing is planned as a later,
   guarded advanced tab.
+- 197 of 202 catalog cars carry a screened stock template (NTSC-U 193/196);
+  the rest are reported as skipped by Add All Cars until a clean sample
+  containing them turns up.
+- Deleting garage car #1 warns first: GT3 appears to keep the currently
+  selected car in slot 1 (no pointer field exists in samples).
