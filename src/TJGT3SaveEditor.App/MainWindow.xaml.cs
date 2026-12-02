@@ -222,7 +222,10 @@ public partial class MainWindow : Window
     private void Delete_Click(object sender, RoutedEventArgs e)
     {
         if (_vm.SelectedCar is null) return;
-        var result = MessageBox.Show($"Delete {_vm.SelectedCar.Name} from the garage?",
+        string message = $"Delete {_vm.SelectedCar.Name} from the garage?";
+        if (_vm.SelectedCar.Index == 0)
+            message += "\n\nThis is car #1 in the garage. GT3 appears to keep your currently selected car in slot 1, so deleting it will change which car is selected when you load the save.";
+        var result = MessageBox.Show(message,
             "Delete car", MessageBoxButton.YesNo, MessageBoxImage.Warning);
         if (result != MessageBoxResult.Yes) return;
         try { _vm.DeleteSelected(); }
