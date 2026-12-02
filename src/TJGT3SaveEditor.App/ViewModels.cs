@@ -214,6 +214,8 @@ public sealed class MainViewModel : ViewModelBase
         StatusText = _document.CrcValid
             ? $"Opened {location.DisplayName} — {_document.CarCount} cars, checksum OK."
             : $"Opened {location.DisplayName} — {_document.CarCount} cars. Warning: checksum mismatch (file may be corrupt); saving will rewrite the checksum.";
+        if (location is Ps2CardLocation cardLocation)
+            StatusText += $" Card free space: {cardLocation.FreeBytes / 1024.0:N0} KB.";
     }
 
     public void RefreshAll()
